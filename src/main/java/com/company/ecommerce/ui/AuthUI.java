@@ -34,7 +34,7 @@ public class AuthUI {
             // =========================
             Address residential = readAddress("Residential");
 
-            String same = InputUtil.getString("Is Shipping address same as Residential? (yes/no): ");
+            String same = InputUtil.getString("Is Shipping address same as Residential? (yes/no): ").trim();
 
             Address shipping;
             if (same.equalsIgnoreCase("yes")) {

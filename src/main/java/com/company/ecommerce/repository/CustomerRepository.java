@@ -4,6 +4,7 @@ import com.company.ecommerce.model.Customer;
 import com.company.ecommerce.util.CsvParser;
 
 import java.io.IOException;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
@@ -13,7 +14,7 @@ public class CustomerRepository {
 
     public CustomerRepository(CsvParser csvParser) throws IOException {
         this.csvParser = csvParser;
-        customers = csvParser.getCustomersFromCsv();
+        customers = new ArrayList<>(csvParser.getCustomersFromCsv());
     }
 
     //Get all Customers
